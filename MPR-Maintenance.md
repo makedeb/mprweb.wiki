@@ -1,1 +1,0 @@
-This section contains useful information for people managing instances of the MPR.
