@@ -1,0 +1,1 @@
+If the server fails to start due to the `mariadb` container complaining about the socket being used by another process, you may want to try removing the mariadb volume with the `docker volume` commands.
